@@ -1,12 +1,11 @@
 # Next.js + Prisma Starter Template
 
-This repository is a starter template for building Next.js applications with Prisma and PostgreSQL. It includes a generated Prisma client, a local PostgreSQL Docker setup, and a seed script for quickly initializing product data in development.
+This repository is a starter template for building Next.js applications with Prisma and PostgreSQL. It includes a local PostgreSQL Docker setup, and a seed script for quickly initializing product data in development.
 
 ## What’s Included
 
 - Next.js 16 app-router project structure
 - Prisma 7 setup with a PostgreSQL datasource
-- Generated Prisma client in `generated/prisma`
 - Local PostgreSQL via Docker Compose
 - Seed script for `Product` records
 - TypeScript, ESLint, and modern Next.js defaults
@@ -19,8 +18,6 @@ pagination_auth/
 │  ├─ page.tsx
 │  ├─ layout.tsx
 │  └─ globals.css
-├─ generated/
-│  └─ prisma/
 ├─ lib/
 │  └─ prisma.ts
 ├─ prisma/
